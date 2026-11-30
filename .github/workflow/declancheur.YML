@@ -1,0 +1,13 @@
+name: declancheur
+on: 
+  push: 
+    branch: [main]
+  pull_request:
+  WORKFLOW_DISPATCH:
+jobs:
+  info:
+    runs-on: ubuntu-latest
+    steps:
+       run: echo "Evenemenent = ${{github.event_name}}, branche = ${{github.ref_namme}}"
+    
+      
