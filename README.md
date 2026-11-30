@@ -5,9 +5,9 @@ Ce projet consiste à développer une page web interactive permettant de calcule
 
 ## 👥 Équipe et Rôles
 * **Lead / Intégrateur :** Kouassi Yanis Maëva Denielle (Gestion du dépôt, squelette initial, intégration des PR et versioning v1.0)
-* **Dev A (Données) :** [Nom du Dev A] (Gestion de `donnees.js` et des résultats de matchs)
-* **Dev B (Logique) :** [Nom du Dev B] (Gestion de `classement.js` et des scripts de calcul)
-* **Dev C (Design) :** [Nom du Dev C] (Gestion de `style.css` et de la charte graphique aux couleurs de la Côte d'Ivoire)
+* **Dev A (Données) :** Tuo Mikan (Gestion de `donnees.js` et des résultats de matchs)
+* **Dev B (Logique) :** Dely Fah Flavie (Gestion de `classement.js` et des scripts de calcul)
+* **Dev C (Design) :** Ouattara Senidigui Eve-Roxane (Gestion de `style.css` et de la charte graphique aux couleurs de la Côte d'Ivoire)
 
 ## 🚀 Comment ouvrir et tester la page
 1. Clonez le dépôt sur votre machine locale :
