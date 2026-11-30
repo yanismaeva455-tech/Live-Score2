@@ -13,5 +13,5 @@ sd: 0, se: 0 },
 ext: "Compilateurs", sd: 1, se: 3 },
 { dom: "Debuggers",
 ext: "Routeurs",
-sd: 2, se: 1 }
+sd: 1, se: 2 }
 ];
