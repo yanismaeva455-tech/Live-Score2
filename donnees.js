@@ -1,3 +1,4 @@
+//match 
 const MATCHS = [
 { dom: "Compilateurs", ext: "Routeurs",
 sd: 3, se: 1 },
@@ -13,5 +14,8 @@ sd: 0, se: 0 },
 ext: "Compilateurs", sd: 1, se: 3 },
 { dom: "Debuggers",
 ext: "Routeurs",
-sd: 1, se: 2 }
+sd: 2, se: 1 },
+{ dom: "Debugger",
+ext: "Routeur",
+sd: 2, se: 2 }
 ];
