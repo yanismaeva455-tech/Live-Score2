@@ -1,6 +1,5 @@
 name: Premier Workflow
 on: push
-
 jobs:
   bonjour:
     runs-on: ubuntu-latest
